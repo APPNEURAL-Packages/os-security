@@ -1,7 +1,7 @@
 {
   "name": "@appneural/os-security",
   "version": "0.1.0",
-  "description": "Tenant, role, permission, and request actor helpers for Appneural OS projects.",
+  "description": "Tenant, role, permission, and request actor helpers for APPNEURAL OS projects.",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
